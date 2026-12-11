@@ -9,7 +9,7 @@
 - **Networking & Diagnostics:** TCP/IP, DNS, DHCP, VPN, VLAN, Cisco Switches, Firewalls, **Wireshark**, Nmap
 - **Systems & Cloud:** Windows 10/11, Windows Server, Linux, **Microsoft 365**, Active Directory, Azure AD, GPO
 - **Automation & Virtualization:** **PowerShell**, Bash, VMware (ESXi/vSphere), Nagios, Zabbix
-- **Certifications:** CCNA • RHCSA • CEH • CNSS
+- **Training:** CCNA • RHCSA • CEH
 
 ---
 
