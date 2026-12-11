@@ -15,10 +15,3 @@
 
 #### 🚀 Featured Project
 - **[IT-Network-Labs](https://github.com/Jisan93/IT-Network-Labs)** — Zero-dependency **PowerShell IT Support & Security Automation Toolkit** (workstation health checks, firewall/port audits, multi-site AD/M365 onboarding, 48h incident log triage) + **Live Wireshark Packet Diagnostics** (DNS, TCP 3-way handshake/HTTP, ICMP).
-
----
-
-#### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/jisan-ahamed-665b3516b](https://linkedin.com/in/jisan-ahamed-665b3516b)
-- **Email:** jisanahmed002@gmail.com
-- **Location:** Vienna, Austria
