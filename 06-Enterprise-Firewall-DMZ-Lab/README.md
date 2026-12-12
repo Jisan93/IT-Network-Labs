@@ -6,7 +6,7 @@ This lab demonstrates the design, implementation, and verification of a three-zo
 ---
 
 ## Network Topology
-![Network Topology](Topology.PNG)
+![Network Topology](Topology.png)
 
 ### IP Addressing & Security Zones
 
@@ -97,12 +97,12 @@ policy-map global_policy
 ### 1. External Web Access to DMZ (`http://203.0.113.10`)
 Verified that `EXT-PC01` (`8.8.8.8`) successfully loads the web page hosted on `DMZ-WEB01` (`172.16.10.10`) via its Static NAT public IP (`203.0.113.10`).
 
-![DMZ Web Access](DMZ-Web_Access.PNG)
+![DMZ Web Access](DMZ-Web_Access.png)
 
 ### 2. Firewall ACL Hits & NAT Translations
 Verified active ACL hit counters (`show access-list`) and Static NAT translation table (`show xlate`) on `CORP-FW01`.
 
-![ASA Verification](ASA-Verification.PNG)
+![ASA Verification](ASA-Verification.png)
 
 ### 3. Security Policy Test Matrix
 
