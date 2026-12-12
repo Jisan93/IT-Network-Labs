@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Network &amp; Firewall Security Audit Report</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 30px; background: #f8fafc; color: #1e293b; }
+  .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 24px; max-width: 820px; }
+  h1 { color: #1b365d; margin-top: 0; font-size: 20px; border-bottom: 2px solid #1b365d; padding-bottom: 8px; }
+  h2 { color: #0d9488; font-size: 15px; margin-top: 20px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+  th, td { border-bottom: 1px solid #e2e8f0; padding: 8px; text-align: left; }
+  th { background: #1b365d; color: #fff; }
+  .pass { color: #047857; font-weight: bold; background: #d1fae5; padding: 2px 7px; border-radius: 4px; font-size: 11px; }
+  .warn { color: #b45309; font-weight: bold; background: #fef3c7; padding: 2px 7px; border-radius: 4px; font-size: 11px; }
+  .fail { color: #b91c1c; font-weight: bold; background: #fee2e2; padding: 2px 7px; border-radius: 4px; font-size: 11px; }
+  .footer { margin-top: 18px; font-size: 11px; color: #64748b; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Endpoint Network &amp; Firewall Security Audit Report</h1>
+  <p><b>Audit Timestamp:</b> 2026-12-10 22:50:22 &nbsp;|&nbsp; <b>Host:</b> JISANAHAMED &nbsp;|&nbsp; <b>Engineer:</b> Jisan Ahamed Sharkar</p>
+
+  <h2>1. Windows Defender Firewall Profiles</h2>
+  <table>
+    <tr><th>Profile</th><th>Status</th><th>Default Inbound</th><th>Default Outbound</th></tr>
+    <tr><td><b>Domain</b></td><td><span class='pass'>ENABLED</span></td><td>NotConfigured</td><td>NotConfigured</td></tr>
+<tr><td><b>Private</b></td><td><span class='pass'>ENABLED</span></td><td>NotConfigured</td><td>NotConfigured</td></tr>
+<tr><td><b>Public</b></td><td><span class='pass'>ENABLED</span></td><td>NotConfigured</td><td>NotConfigured</td></tr>
+  </table>
+
+  <h2>2. Endpoint Protection &amp; Network Gateway</h2>
+  <table>
+    <tr><th>Security / Network Control</th><th>Verified Status</th></tr>
+    <tr><td>Microsoft Defender Antivirus</td><td><span class='pass'>ACTIVE</span></td></tr>
+    <tr><td>Real-Time Threat Protection</td><td><span class='pass'>ENABLED</span> &nbsp; (Signatures: 0 day(s) old)</td></tr>
+    <tr><td>Default Gateway (10.0.0.138)</td><td><span class='pass'>REACHABLE</span></td></tr>
+    <tr><td>External Internet Connectivity</td><td><span class='pass'>ONLINE (1.1.1.1)</span></td></tr>
+    <tr><td>Total Active Listening TCP Ports</td><td><b>25</b> sockets scanned (3 notable service ports audited below)</td></tr>
+  </table>
+
+  <h2>3. Notable Listening TCP Ports &amp; Exposure Check</h2>
+  <table>
+    <tr><th>Port</th><th>Service</th><th>Bind Scope</th><th>Process</th><th>Risk Rating</th></tr>
+    <tr><td><b>135</b></td><td>RPC Endpoint Mapper</td><td>All Interfaces</td><td>svchost</td><td><span class='pass'>LOW</span></td></tr>
+<tr><td><b>139</b></td><td>NetBIOS Session</td><td>Local (192.168.30.1)</td><td>System</td><td><span class='pass'>LOW</span></td></tr>
+<tr><td><b>445</b></td><td>SMB File Sharing</td><td>All Interfaces</td><td>System</td><td><span class='warn'>REVIEW</span></td></tr>
+  </table>
+</div>
+</body>
+</html>

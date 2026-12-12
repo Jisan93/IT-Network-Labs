@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Windows 48-Hour Incident &amp; Escalation Report</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 28px; background: #f8fafc; color: #1e293b; }
+  .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 24px; max-width: 960px; }
+  h1 { color: #1b365d; margin-top: 0; font-size: 20px; border-bottom: 2px solid #1b365d; padding-bottom: 8px; }
+  h2 { color: #0d9488; font-size: 15px; margin-top: 20px; }
+  .kpi { display: flex; gap: 14px; margin: 12px 0 18px 0; }
+  .kpi-box { background: #f1f5f9; border-left: 4px solid #1b365d; padding: 10px 14px; border-radius: 4px; flex: 1; }
+  .kpi-num { font-size: 20px; font-weight: bold; color: #1b365d; }
+  .kpi-lbl { font-size: 11px; color: #475569; text-transform: uppercase; }
+  table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 12.5px; }
+  th, td { border-bottom: 1px solid #e2e8f0; padding: 7px 8px; text-align: left; vertical-align: top; }
+  th { background: #1b365d; color: #fff; }
+  .pass { color: #047857; font-weight: bold; background: #d1fae5; padding: 2px 6px; border-radius: 4px; font-size: 10.5px; }
+  .warn { color: #b45309; font-weight: bold; background: #fef3c7; padding: 2px 6px; border-radius: 4px; font-size: 10.5px; }
+  .fail { color: #b91c1c; font-weight: bold; background: #fee2e2; padding: 2px 6px; border-radius: 4px; font-size: 10.5px; }
+  .footer { margin-top: 18px; font-size: 11px; color: #64748b; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Windows 48-Hour Incident &amp; 2nd-Level Escalation Report</h1>
+  <p><b>Generated:</b> 2026-12-10 22:49:03 &nbsp;|&nbsp; <b>Host:</b> JISANAHAMED &nbsp;|&nbsp; <b>Engineer:</b> Jisan Ahamed Sharkar</p>
+
+  <div class="kpi">
+    <div class="kpi-box"><div class="kpi-num">0</div><div class="kpi-lbl">Critical Events (48h)</div></div>
+    <div class="kpi-box"><div class="kpi-num">30</div><div class="kpi-lbl">Error Events (48h)</div></div>
+    <div class="kpi-box"><div class="kpi-num">3</div><div class="kpi-lbl">Storage Volumes Checked</div></div>
+    <div class="kpi-box"><div class="kpi-num">03_Incident_Events_48h.csv</div><div class="kpi-lbl">Full Escalation CSV Log</div></div>
+  </div>
+
+  <h2>1. Storage Capacity Threshold Check</h2>
+  <table>
+    <tr><th>Drive</th><th>Free / Total Space</th><th>% Free</th><th>Health Status</th></tr>
+    <tr><td><b>C:</b> (Windows)</td><td>27.71 GB / 268.25 GB</td><td>10.3%</td><td><span class='warn'>WARNING (&lt;15% FREE)</span></td></tr>
+<tr><td><b>D:</b> (Study Material)</td><td>322.86 GB / 400 GB</td><td>80.7%</td><td><span class='pass'>HEALTHY</span></td></tr>
+<tr><td><b>E:</b> (Software)</td><td>213.56 GB / 283.4 GB</td><td>75.4%</td><td><span class='pass'>HEALTHY</span></td></tr>
+  </table>
+
+  <h2>2. Core Corporate IT Services</h2>
+  <table>
+    <tr><th>Windows Service</th><th>Status</th></tr>
+    <tr><td><b>DNS Client</b> (Dnscache)</td><td><span class='pass'>Running</span></td></tr>
+<tr><td><b>DHCP Client</b> (Dhcp)</td><td><span class='pass'>Running</span></td></tr>
+<tr><td><b>Windows Time (Kerberos/AD Sync)</b> (W32Time)</td><td><span class='warn'>Stopped</span></td></tr>
+<tr><td><b>Microsoft Defender Antivirus</b> (WinDefend)</td><td><span class='pass'>Running</span></td></tr>
+<tr><td><b>Print Spooler</b> (Spooler)</td><td><span class='pass'>Running</span></td></tr>
+<tr><td><b>Windows Event Log</b> (EventLog)</td><td><span class='pass'>Running</span></td></tr>
+  </table>
+
+  <h2>3. Top Recent System &amp; Application Errors (Last 48 Hours)</h2>
+  <table>
+    <tr><th>Time</th><th>Log</th><th>Severity</th><th>Source / Event ID</th><th>Diagnostic Summary</th></tr>
+    <tr><td>12-10 08:39</td><td>System</td><td><span class='warn'>Error</span></td><td>Service Control Manager (ID: 7023)</td><td>The Manager f&#252;r heruntergeladene Karten service terminated with the following error:  The request is not supported.</td></tr>
+<tr><td>12-10 08:39</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-DistributedCOM (ID: 10010)</td><td>The server {583C0B7A-E536-4020-9F62-002DA58A5B81} did not register with DCOM within the required timeout.</td></tr>
+<tr><td>12-10 08:38</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-Windows Firewall With Advanced Security (ID: 2042)</td><td>Config Read Failed Config:	18 Error:	Access is denied.</td></tr>
+<tr><td>12-10 08:37</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-Windows Firewall With Advanced Security (ID: 2042)</td><td>Config Read Failed Config:	18 Error:	Access is denied.</td></tr>
+<tr><td>12-10 08:37</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-Windows Firewall With Advanced Security (ID: 2042)</td><td>Config Read Failed Config:	18 Error:	Access is denied.</td></tr>
+<tr><td>12-10 08:36</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-BitLocker-Driver (ID: 24641)</td><td>An unexpected error was encountered attempting to retrieve the BitLocker volume master key during restart.</td></tr>
+<tr><td>12-10 08:36</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-BitLocker-Driver (ID: 24641)</td><td>An unexpected error was encountered attempting to retrieve the BitLocker volume master key during restart.</td></tr>
+<tr><td>12-10 08:36</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-BitLocker-Driver (ID: 24641)</td><td>An unexpected error was encountered attempting to retrieve the BitLocker volume master key during restart.</td></tr>
+<tr><td>12-10 01:49</td><td>System</td><td><span class='warn'>Error</span></td><td>Service Control Manager (ID: 7023)</td><td>The Telefondienst service terminated with the following error:  A system shutdown is in progress.</td></tr>
+<tr><td>12-10 01:49</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-DistributedCOM (ID: 10005)</td><td>DCOM got error &quot;1115&quot; attempting to start the service wuauserv with arguments &quot;Nicht verf&#252;gbar&quot; in order to run the...</td></tr>
+<tr><td>12-10 01:49</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-DistributedCOM (ID: 10005)</td><td>DCOM got error &quot;1115&quot; attempting to start the service wuauserv with arguments &quot;Nicht verf&#252;gbar&quot; in order to run the...</td></tr>
+<tr><td>12-10 01:49</td><td>System</td><td><span class='warn'>Error</span></td><td>Microsoft-Windows-DistributedCOM (ID: 10005)</td><td>DCOM got error &quot;1115&quot; attempting to start the service wuauserv with arguments &quot;Nicht verf&#252;gbar&quot; in order to run the...</td></tr>
+  </table>
+</div>
+</body>
+</html>
