@@ -20,6 +20,7 @@
 | **03** | [**Network Diagnostics & Packet Analysis**](./03-Wireshark-Network-Diagnostics) | Wireshark, DNS, TCP/HTTP, ICMP | IT Support / Network Operations |
 | **04** | [**Enterprise VLAN Segmentation & Inter-VLAN Routing**](./04-Enterprise-VLAN-Routing-Lab) | Cisco Packet Tracer, 802.1Q Trunking, Router-on-a-Stick | Network Engineer / Infrastructure |
 | **05** | [**Enterprise Office DHCP, Voice/Data VLANs & Relay Lab**](./05-Enterprise-Office-DHCP-VLAN-Lab) | Cisco Packet Tracer, DHCP Relay (`ip helper-address`), Voice/Data VLANs, VoIP & Printer | Network Engineer / SysAdmin / IT Support |
+| **06** | [**Enterprise Firewall & DMZ Security Lab**](./06-Enterprise-Firewall-DMZ-Lab) | 3-zone enterprise perimeter security architecture with Dynamic PAT, Static NAT for DMZ web publishing, granular inbound ACLs, and stateful ICMP inspection.
 
 ---
 
