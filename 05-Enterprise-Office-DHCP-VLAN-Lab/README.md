@@ -91,7 +91,7 @@ interface gig0/0.30
 ## Verification & Outputs
 
 ### 1. Centralized DHCP Scopes (`DHCP-SRV01`)
-![DHCP Server Scopes](DHCP-Server-Pools.png)
+(DHCP-Server-Pools.png)
 
 ### 2. Dynamic Lease & Cross-VLAN Connectivity
 Verified automatic DHCP lease assignment on `STAFF-LP01` (`ipconfig /all`) and end-to-end ICMP reachability across VLANs to the **Network Printer (`192.168.30.20`)** and **Cisco IP Phone (`192.168.20.50`)**:
@@ -103,4 +103,3 @@ Verified automatic DHCP lease assignment on `STAFF-LP01` (`ipconfig /all`) and e
 - `Topology.png` — Cisco Packet Tracer office network topology diagram
 - `DHCP-Server-Pools.png` — Centralized DHCP scopes configuration on `DHCP-SRV01`
 - `Cross-VLAN-Verification.png` — Client `ipconfig /all` and cross-VLAN ping verification
-- `Enterprise-Office-DHCP-VLAN-Lab.pkt` — Cisco Packet Tracer lab file *(optional)*
