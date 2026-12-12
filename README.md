@@ -1,4 +1,4 @@
-# Microsoft 365 Phishing Triage & MFA Containment Lab
+# Microsoft 365 Phishing Triage & MFA
 
 A hands-on **Email Header Triage Script (PowerShell)** and **L1/L2 Incident Response Playbook** designed for IT Service Desk, Microsoft 365 Administration, and Junior Security Operations workflows.
 
