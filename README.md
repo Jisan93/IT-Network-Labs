@@ -15,10 +15,11 @@
 
 | # | Project | Tech / Tools | Target Role |
 | :--- | :--- | :--- | :--- |
-| **01** | [**Windows Baseline Security Audit Script**](./01-PowerShell-IT-Automation-Toolkit) | PowerShell, Windows 10/11, SIDs, Security Baselines | SysAdmin / IT Support |
-| **02** | [**M365 Phishing Header Triage & MFA Playbook**](./02-M365-Phishing-MFA-Triage-Lab) | PowerShell, M365, Entra ID, SPF/DKIM/DMARC | M365 Admin / Service Desk / InfoSec |
+| **01** | [**PowerShell IT Support & Security Automation Toolkit**](./01-PowerShell-IT-Automation-Toolkit) | PowerShell, Windows 10/11, Firewall/Ports Audit, Event Logs, HTML/CSV/PDF Reports | SysAdmin / IT Support |
+| **02** | [**M365 Phishing Header Triage & MFA Playbook**](./02-M365-Phishing-MFA-Triage-Lab) | PowerShell, M365, Entra ID, SPF/DKIM/DMARC, L1/L2 IR Playbook | M365 Admin / Service Desk / InfoSec |
 | **03** | [**Network Diagnostics & Packet Analysis**](./03-Wireshark-Network-Diagnostics) | Wireshark, DNS, TCP/HTTP, ICMP | IT Support / Network Operations |
 | **04** | [**Enterprise VLAN Segmentation & Inter-VLAN Routing**](./04-Enterprise-VLAN-Routing-Lab) | Cisco Packet Tracer, 802.1Q Trunking, Router-on-a-Stick | Network Engineer / Infrastructure |
+| **05** | [**Enterprise Office DHCP, Voice/Data VLANs & Relay Lab**](./05-Enterprise-Office-DHCP-VLAN-Lab) | Cisco Packet Tracer, DHCP Relay (`ip helper-address`), Voice/Data VLANs, VoIP & Printer | Network Engineer / SysAdmin / IT Support |
 
 ---
 
