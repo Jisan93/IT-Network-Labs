@@ -60,3 +60,47 @@ interface range fa0/5 - 6
  switchport mode access
  switchport access vlan 30
  spanning-tree portfast
+```
+
+### 2. Gateway Router & DHCP Relay (`OFFICE-RTR01`)
+```ios
+interface gig0/0
+ no shutdown
+
+interface gig0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+ ip helper-address 192.168.30.10
+
+interface gig0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ ip helper-address 192.168.30.10
+
+interface gig0/0.30
+ encapsulation dot1Q 30
+ ip address 192.168.30.1 255.255.255.0
+```
+
+### 3. Centralized DHCP Server (`DHCP-SRV01` — `192.168.30.10`)
+- **`VLAN10_DATA` Pool:** Gateway `192.168.10.1` · DNS `192.168.30.10` · Start IP `192.168.10.50` · Subnet `255.255.255.0` · Max Users `50`
+- **`VLAN20_VOICE` Pool:** Gateway `192.168.20.1` · DNS `192.168.30.10` · Start IP `192.168.20.50` · Subnet `255.255.255.0` · Max Users `50`
+
+---
+
+## Verification & Outputs
+
+### 1. Centralized DHCP Scopes (`DHCP-SRV01`)
+![DHCP Server Scopes](DHCP-Server-Pools.png)
+
+### 2. Dynamic Lease & Cross-VLAN Connectivity
+Verified automatic DHCP lease assignment on `STAFF-LP01` (`ipconfig /all`) and end-to-end ICMP reachability across VLANs to the **Network Printer (`192.168.30.20`)** and **Cisco IP Phone (`192.168.20.50`)**:
+![Cross-VLAN Verification](Cross-VLAN-Verification.png)
+
+---
+
+## Repository Files
+- `Topology.png` — Cisco Packet Tracer office network topology diagram
+- `DHCP-Server-Pools.png` — Centralized DHCP scopes configuration on `DHCP-SRV01`
+- `Cross-VLAN-Verification.png` — Client `ipconfig /all` and cross-VLAN ping verification
+- `Enterprise-Office-DHCP-VLAN-Lab.pkt` — Cisco Packet Tracer lab file *(optional)*
