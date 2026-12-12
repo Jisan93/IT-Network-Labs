@@ -1,29 +1,30 @@
-# Windows Baseline Security Audit Script (PowerShell)
+# PowerShell IT Support & Security Automation Toolkit
 
-A lightweight, **read-only PowerShell security audit script** designed for Windows 10/11 and Windows Server environments. It checks core endpoint security baselines and exports structured `.txt` and `.csv` reports for IT Support, System Administration, and Security Compliance reviews.
-
-## Project Overview
-Maintaining a secure Windows baseline across enterprise workstations is a daily responsibility for IT Support Engineers and System Administrators. This script (`ad-windows-baseline-audit.ps1`) automates routine security checks without modifying any system settings.
-
-### Security Checks Included
-| Category | Check Item | Purpose |
-| :--- | :--- | :--- |
-| **Accounts** | Built-in Guest Account (`SID -501`) | Verifies the built-in Guest account is disabled (language-independent) |
-| **Accounts** | Local Administrators Members (`S-1-5-32-544`) | Lists privileged local admin accounts for least-privilege review |
-| **Firewall** | Domain, Private & Public Profiles | Confirms Windows Defender Firewall is enabled across all profiles |
-| **Network/SMB** | SMBv1 Protocol | Ensures legacy, vulnerable SMBv1 protocol is disabled |
-| **Remote Access** | RDP & NLA Status | Verifies RDP status and confirms Network Level Authentication (NLA) is enforced |
+A collection of **read-only PowerShell automation scripts** built for L1/L2 IT Support, System Administration, and Security Operations. Each script automates a common enterprise diagnostic task and exports recruiter- and ticket-ready **HTML, CSV, and PDF reports**.
 
 ---
 
-## Repository Structure
-- `ad-windows-baseline-audit.ps1` — Read-only PowerShell baseline audit script
-- `audit-output.png` — Sample console & report output from a compliant workstation
+## Included Modules & Outputs
+
+| Module | Script | Generated Reports & Exports | Purpose |
+| :--- | :--- | :--- | :--- |
+| **1. Network & Firewall Security Audit** | `01-Network-Security-Audit.ps1` | `01_Network_Security_Audit.html`, `01_Open_Ports_Audit.csv`, `Network & Firewall Security Audit Report.pdf` | Audits listening TCP/UDP ports, firewall profiles, and network exposure |
+| **2. 48-Hour Incident Log Analyzer** | `03-Incident-Log-Analyzer.ps1` | `03_Incident_Escalation_Report.html`, `03_Incident_Events_48h.csv`, `Windows 48-Hour Incident & Escalation Report.pdf` | Extracts critical/error Windows Event Logs from the last 48 hours for L1 → L2 escalation |
+| **3. Workstation Health Check & Asset Audit** | `IT-HealthCheck.ps1` | `IT_Health_Report.html`, `IT_Asset_Summary.csv` | Collects CPU, RAM, disk, uptime, and hardware asset inventory data |
 
 ---
 
 ## How to Run
-Open **PowerShell as Administrator** and run:
+Open **PowerShell as Administrator**, navigate to this folder, and run any script:
+
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\ad-windows-baseline-audit.ps1
+
+# Run Network & Firewall Security Audit
+.\01-Network-Security-Audit.ps1
+
+# Run 48-Hour Incident Log Analyzer
+.\03-Incident-Log-Analyzer.ps1
+
+# Run Workstation Health Check
+.\IT-HealthCheck.ps1
