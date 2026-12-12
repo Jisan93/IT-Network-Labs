@@ -1,4 +1,4 @@
-# 06 - Enterprise Firewall & DMZ Security Lab
+# 06 - Enterprise Firewall & DMZ Security Lab (Cisco ASA 5506-X)
 
 ## Project Overview
 This lab demonstrates the design, implementation, and verification of a three-zone enterprise perimeter security architecture using a **Cisco ASA 5506-X** firewall in Cisco Packet Tracer. It models a standard European/Austrian corporate office setup by isolating internal workstations (`Inside`), public-facing services (`DMZ`), and untrusted external traffic (`Outside`) using security levels, NAT/PAT, and granular Access Control Lists (ACLs).
@@ -6,7 +6,7 @@ This lab demonstrates the design, implementation, and verification of a three-zo
 ---
 
 ## Network Topology
-![Network Topology](Topology.png)
+![Network Topology](Topology.PNG)
 
 ### IP Addressing & Security Zones
 
@@ -88,3 +88,35 @@ access-group DMZ_IN in interface dmz
 policy-map global_policy
  class inspection_default
   inspect icmp
+```
+
+---
+
+## Verification & Testing
+
+### 1. External Web Access to DMZ (`http://203.0.113.10`)
+Verified that `EXT-PC01` (`8.8.8.8`) successfully loads the web page hosted on `DMZ-WEB01` (`172.16.10.10`) via its Static NAT public IP (`203.0.113.10`).
+
+![DMZ Web Access](DMZ-Web_Access.PNG)
+
+### 2. Firewall ACL Hits & NAT Translations
+Verified active ACL hit counters (`show access-list`) and Static NAT translation table (`show xlate`) on `CORP-FW01`.
+
+![ASA Verification](ASA-Verification.PNG)
+
+### 3. Security Policy Test Matrix
+
+| Source | Destination | Protocol / Port | Expected Result | Actual Result |
+| :--- | :--- | :--- | :---: | :---: |
+| `EXT-PC01` (`8.8.8.8`) | `203.0.113.10` (DMZ Web) | HTTP (TCP 80) | **Allow** | Pass |
+| `EXT-PC01` (`8.8.8.8`) | `203.0.113.10` (DMZ Web) | SSH (TCP 22) | **Drop** | Pass (Blocked) |
+| `EXT-PC01` (`8.8.8.8`) | `203.0.113.10` / `192.168.10.10` | ICMP (`echo-request`) | **Drop** | Pass (Timed Out) |
+| `OFFICE-PC01` (`192.168.10.10`) | `8.8.8.8` (Internet) | ICMP (`ping`) | **Allow** | Pass (Reply) |
+| `OFFICE-PC01` (`192.168.10.10`) | `172.16.10.10` (DMZ Private IP) | ICMP (`ping`) | **Allow** | Pass (Reply) |
+
+---
+
+## Key Takeaways & Real-World Relevance
+* **Least-Privilege Perimeter Security:** Exposing only TCP Port 80 to the DMZ while dropping administrative ports (SSH) and unsolicited ICMP scans reduces the attack surface.
+* **NAT Hairpinning Awareness:** Internal users access DMZ resources via private IP (`172.16.10.10`) or Split-Horizon DNS in production rather than looping through the public Static NAT IP.
+* **Troubleshooting Stateful Firewalls:** Understanding why Cisco ASA drops return ICMP traffic by default—and how to resolve it via `inspect icmp` and `echo-reply` ACLs—is a frequent real-world L2/L3 network support scenario.
