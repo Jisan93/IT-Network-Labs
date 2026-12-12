@@ -4,9 +4,6 @@ A hands-on **Cisco networking lab** demonstrating **Layer 2 VLAN segmentation**,
 
 ## Network Topology
 ![Enterprise VLAN Topology](Topology.png)
-![Inter-VLAN Ping Verification (IT to HR)](Inter-VLAN%20Ping%20Verification.png)
-
-![Inter-VLAN Ping Verification (HR to IT)](Ping%20HR%20to%20IT.png)
 
 ## Lab Architecture & IP Addressing Plan
 
@@ -33,7 +30,9 @@ A hands-on **Cisco networking lab** demonstrating **Layer 2 VLAN segmentation**,
 ## Verification & Connectivity Test
 Verified end-to-end Inter-VLAN communication via ICMP `ping` from `IT-WS01` (VLAN 10) to `HR-WS01` (VLAN 20):
 
-![Inter-VLAN Ping Verification](inter-vlan-ping.png)
+![Inter-VLAN Ping Verification (IT to HR)](Inter-VLAN%20Ping%20Verification.png)
+
+![Inter-VLAN Ping Verification (HR to IT)](Ping%20HR%20to%20IT.png)
 
 ## Repository Files
 - `topology.png` — Cisco Packet Tracer network topology diagram
