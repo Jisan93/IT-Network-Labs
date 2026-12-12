@@ -1,4 +1,4 @@
-# 06 - Enterprise Firewall & DMZ Security Lab (Cisco ASA 5506-X)
+# 06 - Enterprise Firewall & DMZ Security Lab
 
 ## Project Overview
 This lab demonstrates the design, implementation, and verification of a three-zone enterprise perimeter security architecture using a **Cisco ASA 5506-X** firewall in Cisco Packet Tracer. It models a standard European/Austrian corporate office setup by isolating internal workstations (`Inside`), public-facing services (`DMZ`), and untrusted external traffic (`Outside`) using security levels, NAT/PAT, and granular Access Control Lists (ACLs).
