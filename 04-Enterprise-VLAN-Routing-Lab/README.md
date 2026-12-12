@@ -32,8 +32,6 @@ Verified end-to-end Inter-VLAN communication via ICMP `ping` from `IT-WS01` (VLA
 
 ![Inter-VLAN Ping Verification (IT to HR)](Inter-VLAN%20Ping%20Verification.png)
 
-![Inter-VLAN Ping Verification (HR to IT)](Ping%20HR%20to%20IT.png)
-
 ## Repository Files
 - `topology.png` — Cisco Packet Tracer network topology diagram
 - `inter-vlan-ping.png` — Inter-VLAN connectivity verification screenshot
