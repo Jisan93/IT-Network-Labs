@@ -1,0 +1,15 @@
+Return-Path: <bounce-alert@secure-login-verify99.ru>
+Received: from mail.secure-login-verify99.ru (185.220.101.45)
+        by mail.company-corp.at with ESMTP id 4x9K2L
+        for <max.mustermann@company-corp.at>; Fri, 11 Dec 2026 09:14:22 +0100
+Authentication-Results: spf=fail (sender IP is 185.220.101.45)
+        smtp.mailfrom=secure-login-verify99.ru;
+        dkim=none (message not signed);
+        dmarc=fail action=quarantine header.from=microsoft-support.com;
+From: "Microsoft 365 IT Support" <security-alert@microsoft-support.com>
+Reply-To: <verify-account-now@gmail.com>
+To: <max.mustermann@company-corp.at>
+Subject: URGENT: Your Microsoft 365 Password Expires in 2 Hours - Verify MFA Now
+Date: Fri, 11 Dec 2026 09:14:18 +0100
+Message-ID: <9981234.phish@secure-login-verify99.ru>
+X-Originating-IP: [185.220.101.45]

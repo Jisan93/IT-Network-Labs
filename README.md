@@ -1,21 +1,22 @@
-# Hi, I'm Jisan Ahamed Sharkar
+# Microsoft 365 Phishing Triage & MFA Containment Lab
 
-**MSc student in Information & Communication Engineering @ Technische Universität Wien (Vienna, Austria)**
-*4+ years of enterprise IT support, network operations and Microsoft 365 experience*
+A hands-on **Email Header Triage Script (PowerShell)** and **L1/L2 Incident Response Playbook** designed for IT Service Desk, Microsoft 365 Administration, and Junior Security Operations workflows.
 
-**Looking for:** IT support / junior systems administration roles and internships in Austria as well as Europe.
-**Languages:** English (fluent) · German (A2, improving)
+## Project Overview
+Phishing emails targeting Microsoft 365 credentials and MFA fatigue remain one of the most common entry points in enterprise environments. This lab demonstrates:
+1. **Automated Email Header Analysis:** A read-only PowerShell script (`analyze-email-header.ps1`) that parses raw email headers to detect `SPF`, `DKIM`, and `DMARC` failures, domain spoofing (`Return-Path` / `Reply-To` mismatches), and social engineering urgency cues.
+2. **M365 Incident Containment Playbook:** A structured L1 → L2 response workflow covering session revocation, MFA reset, malicious inbox rule inspection, and escalation documentation.
 
 ---
 
-## Core skills
-- **Microsoft 365 & Windows:** Exchange, Teams, SharePoint, Active Directory, Azure AD, Group Policy, Windows Server
-- **Networking:** TCP/IP, DNS, DHCP, VPN, VLAN, firewalls, Wireshark
-- **Automation:** PowerShell, Bash, Python
-- **Monitoring:** Nagios, Zabbix
-- **Training:** CCNA · RHCSA · CEH
+## Repository Structure
+- `analyze-email-header.ps1` — Read-only PowerShell triage script with risk scoring
+- `sample-phishing-header.txt` — Synthetic phishing email header ("M365 Password Expiry" lure)
+- `header-triage-output.png` — Console output screenshot from the triage run
 
-## Featured projects
-- **AD Onboarding & Offboarding Automation** – creates and closes user accounts from an HR list, with dry runs and audit logs. PowerShell + Active Directory lab.
-- **IT Support PowerShell Toolkit** – workstation health checks, port/firewall audits and 48-hour event-log triage, with readable reports.
-- **Network Diagnostics with Wireshark** – packet analysis of real support cases: DNS, TCP handshake/HTTP, ICMP.
+---
+
+## How to Run
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\analyze-email-header.ps1 -HeaderFile ".\sample-phishing-header.txt"
