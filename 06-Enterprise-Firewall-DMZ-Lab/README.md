@@ -115,8 +115,3 @@ Verified active ACL hit counters (`show access-list`) and Static NAT translation
 | `OFFICE-PC01` (`192.168.10.10`) | `172.16.10.10` (DMZ Private IP) | ICMP (`ping`) | **Allow** | Pass (Reply) |
 
 ---
-
-## Key Takeaways & Real-World Relevance
-* **Least-Privilege Perimeter Security:** Exposing only TCP Port 80 to the DMZ while dropping administrative ports (SSH) and unsolicited ICMP scans reduces the attack surface.
-* **NAT Hairpinning Awareness:** Internal users access DMZ resources via private IP (`172.16.10.10`) or Split-Horizon DNS in production rather than looping through the public Static NAT IP.
-* **Troubleshooting Stateful Firewalls:** Understanding why Cisco ASA drops return ICMP traffic by default—and how to resolve it via `inspect icmp` and `echo-reply` ACLs—is a frequent real-world L2/L3 network support scenario.
