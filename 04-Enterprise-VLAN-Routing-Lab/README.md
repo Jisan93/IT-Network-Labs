@@ -3,7 +3,10 @@
 A hands-on **Cisco networking lab** demonstrating **Layer 2 VLAN segmentation**, **802.1Q trunking**, and **Router-on-a-Stick (Inter-VLAN Routing)** between isolated corporate departments (`BRVZ IT` and `HR Dept`).
 
 ## Network Topology
-![Enterprise VLAN Topology](topology.png)
+![Enterprise VLAN Topology](Topology.png)
+![Inter-VLAN Ping Verification (IT to HR)](Inter-VLAN%20Ping%20Verification.png)
+
+![Inter-VLAN Ping Verification (HR to IT)](Ping%20HR%20to%20IT.png)
 
 ## Lab Architecture & IP Addressing Plan
 
