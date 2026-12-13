@@ -1,4 +1,4 @@
-# 07 - OPNsense Enterprise Firewall & DMZ Segmentation Lab (VMware)
+# 07 - OPNsense Enterprise Firewall & DMZ Segmentation Lab
 
 ## Project Overview
 This hands-on lab demonstrates the deployment, configuration, and real-time traffic verification of an open-source enterprise firewall (**OPNsense 26.7**) inside **VMware Workstation**. It models a production corporate network perimeter by isolating internal administration (**LAN**), public-facing services (**DMZ**), and external connectivity (**WAN**) using strict stateful firewall policies and live log monitoring.
@@ -61,7 +61,3 @@ Confirmed real-time **Block** events (`172.16.10.10 → 192.168.10.10`, Label: `
 ![Firewall Live View Block Log](live-view-block.png)
 
 ---
-
-## Real-World Troubleshooting Highlights
-* **VMware Network Isolation:** Replaced VMware `Host-only` networking (which conflicted with custom `192.168.10.0/24` routing) with dedicated **VMware LAN Segments** for clean Layer 2 isolation.
-* **Service & Interface Diagnostics:** Used OPNsense shell utilities (`ifconfig`, `sockstat -4 -l | grep lighttpd`, `pfctl -s info`) and Ubuntu `nc -zv` port probes to verify HTTPS (`443`) availability and persist static LAN IPv4 addressing.
