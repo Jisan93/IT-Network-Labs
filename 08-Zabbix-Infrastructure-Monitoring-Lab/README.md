@@ -25,7 +25,7 @@ This lab extends my VMware **OPNsense Firewall & DMZ** environment into a centra
 
 ---
 
-## 3. Zabbix 7.0 LTS Containerized Deployment (Docker Compose)
+## 3. Containerized Deployment
 
 To avoid host OS package conflicts and mirror modern Linux operations, the Zabbix stack was deployed using **Docker Compose** with persistent MySQL storage and automated health checks:
 
@@ -52,7 +52,7 @@ All three infrastructure nodes (`Zabbix server`, `OPNsense-FW01`, and `DMZ-WEB01
 
 ---
 
-## 5. Real-World Troubleshooting & Incident Simulation
+## 5. Troubleshooting & Incident Simulation
 
 ### A. Live Incident Triage (`DMZ-WEB01` Outage)
 - **Trigger:** `DMZ-WEB01` (`172.16.10.10`) lost network reachability, triggering a **High** severity alert: `ICMP Ping: Unavailable by ICMP ping`.
@@ -60,13 +60,3 @@ All three infrastructure nodes (`Zabbix server`, `OPNsense-FW01`, and `DMZ-WEB01
 - **Verification:** Confirmed ICMP reachability from the monitoring server and verified that Zabbix automatically transitioned the alert from **PROBLEM** to **RESOLVED** with exact recovery duration.
 
 ![Incident Problem and Resolution](incident-problem-resolved.png)
-
-### B. Engineering Challenges Resolved During Build
-1. **OS Dependency Conflict → Container Pivot:** Encountered `dpkg` dependency mismatches on an interim Ubuntu release (`26.10`) when installing LTS `.deb` packages; resolved by pivoting to an isolated **Docker Compose** deployment.
-2. **Dual-Homed Management Access:** Added a dedicated VMware NAT interface (`ens37: 192.168.15.131`) alongside the isolated LAN interface (`ens33: 192.168.10.10`) to enable secure SSH management and browser access from the Windows host without weakening OPNsense WAN rules.
-3. **Firewall Interface Mapping & Loopback Typo:** Corrected swapped `WAN (em0)` / `LAN (em1)` interface assignments on OPNsense and fixed a monitoring target typo (`127.16.10.10` → `172.16.10.10`) that initially masked DMZ reachability status.
-
----
-
-## 6. Skills Demonstrated
-`Zabbix 7.0 LTS` · `Docker & Docker Compose` · `Linux (Ubuntu / Alpine)` · `OPNsense Firewall` · `ICMP & Agent 2 Monitoring` · `Incident Triage & Acknowledgment` · `Multi-Zone Network Troubleshooting`
