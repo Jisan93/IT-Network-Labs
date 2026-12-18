@@ -35,7 +35,7 @@ A containerized **Network Operations Center (NOC)** lab simulating a **17-device
 ### 2. Zabbix Auto-Discovered Hosts (17 Devices — Healthy)
 ![Zabbix 17 Auto-Discovered Hosts](03-zabbix-17-hosts.png)
 
-### 3. Live Outage Triage, Acknowledgement (`INC-201`) & Auto-Resolution
+### 3. Live Outage, Acknowledgement & Auto-Resolution
 ![Incident Triage and Auto-Recovery](04-incident-resolved.png)
 
 ### 4. Real-Time Server Telemetry (`SRV-APP01` — Zabbix Agent 2)
@@ -45,8 +45,3 @@ A containerized **Network Operations Center (NOC)** lab simulating a **17-device
 ![Zabbix Live NOC Topology Map](06-zabbix-live-noc-map.png)
 
 ---
-
-## Repository Contents
-- `deploy-17-nodes.sh` — Bash automation script to deploy the 17-node Docker enterprise network
-- `01-enterprise-topology.png` — Multi-site architecture diagram (Vienna HQ, Graz & Linz Branches)
-- `02-docker-17-nodes.png` – `06-zabbix-live-noc-map.png` — Live deployment, discovery, incident triage, and NOC map evidence
