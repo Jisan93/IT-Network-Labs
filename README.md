@@ -24,6 +24,7 @@
 | **07** | [**OPNsense Enterprise Firewall & DMZ Lab**](./07-OPNsense-Firewall-DMZ-Lab) | OPNsense, VMware, 3-Zone Segmentation (WAN/LAN/DMZ), Stateful Rules, Live Log Analysis | Network Engineer / SysAdmin / IT Security |
 | **08** | [**Zabbix Infrastructure Monitoring & Alerting Lab**](./08-Zabbix-Infrastructure-Monitoring-Lab) | Zabbix 7.0 LTS, Docker Compose, MySQL 8.0, Agent 2, ICMP, OPNsense, Linux | Infrastructure / NOC / SysAdmin |
 | **09** | [**Enterprise Zabbix NOC Monitoring Lab**](./09-Enterprise-Zabbix-NOC-Monitoring-Lab) | Zabbix 7.0 LTS, Docker, Bash, Auto-Discovery, Agent 2, ICMP, Live NOC Map | NOC / SysAdmin / Network Operations |
+| **10** | [**Enterprise Active Directory, AGDLP RBAC & GPO Lab**](./10-Enterprise-AD-RBAC-GPO-Lab) | Windows Server 2025, AD DS, DNS, AGDLP RBAC, GPO Hardening, Item-Level Targeting, PowerShell | SysAdmin / IT Support / M365 Admin |
 
 ---
 
