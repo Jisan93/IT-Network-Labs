@@ -20,10 +20,12 @@ A containerized **Network Operations Center (NOC)** lab simulating a **17-device
 
 ## Key Engineering Highlights
 
-1. **Lightweight Infrastructure-as-Code Deployment (`deploy-17-nodes.sh`):** Provisioned all 17 enterprise nodes on an isolated Docker subnet (`172.25.0.0/16`) bridged directly to the containerized Zabbix 7.0 LTS Server—running under ~300 MB RAM.
-2. **Zero-Touch Network Auto-Discovery:** Configured Zabbix Discovery Rules (`ICMP ping` + `Zabbix agent` on port `10050`) and Discovery Actions to automatically classify hosts into `Enterprise/Servers` and `Enterprise/Network` groups and link their respective templates (`Linux by Zabbix agent` and `ICMP Ping`).
-3. **Real-World Troubleshooting (Agent Container Crash Loop):** Diagnosed and resolved a `Restarting (1)` loop on the `zabbix-agent2` server containers caused by CIDR notation (`0.0.0.0/0`) conflicting with Active Checks—fixed by enforcing passive-only mode (`ZBX_ACTIVE_ALLOW="false"`) and verifying via `zabbix_get -k agent.ping`.
-4. **Live Incident Triage & Auto-Recovery:** Simulated a dual-device outage (`docker stop FW-BR-GRAZ-01 SW-HQ-ACC-FL2`), verified High-severity triggers in `Monitoring → Problems`, documented L1/L2 acknowledgement notes (`INC-201`), and confirmed automatic `RESOLVED` recovery upon service restoration.
+| Area | What I Did |
+| :--- | :--- |
+| **Deployment** | Automated 17 nodes on Docker (`172.25.0.0/16`) with `deploy-17-nodes.sh` (<300 MB RAM). |
+| **Auto-Discovery** | Configured Zabbix ICMP & Agent (`10050`) rules to auto-group and apply templates. |
+| **Troubleshooting** | Fixed `zabbix-agent2` crash loop via `ZBX_ACTIVE_ALLOW="false"` and verified with `zabbix_get`. |
+| **Incident Triage** | Simulated outage (`FW-BR-GRAZ-01`, `SW-HQ-ACC-FL2`), acknowledged (`INC-201`), and verified auto-recovery. |
 
 ---
 
