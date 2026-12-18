@@ -1,6 +1,6 @@
 # Enterprise-Zabbix-NOC-Monitoring-Lab
 
-A containerized **Network Operations Center (NOC)** lab simulating a **17-device multi-site corporate infrastructure** (Vienna HQ + Graz & Linz Branches) monitored end-to-end with **Zabbix 7.0 LTS** using automated network discovery, hybrid Agent/ICMP telemetry, live incident triage, and a real-time NOC topology map.
+A containerized **Network Operations Center (NOC)** lab simulating a ** multi-site corporate infrastructure** (Vienna HQ + Graz & Linz Branches) monitored end-to-end with **Zabbix 7.0 LTS** using automated network discovery, hybrid Agent/ICMP telemetry, live incident triage, and a real-time NOC topology map.
 
 ---
 
@@ -8,7 +8,7 @@ A containerized **Network Operations Center (NOC)** lab simulating a **17-device
 
 ![Enterprise 17-Node Network Topology](01-enterprise-topology.png)
 
-### Infrastructure Inventory (`172.25.0.0/16` — `corp-noc-net`)
+### Infrastructure Inventory ( `corp-noc-net`)
 | Category | Count | Hostnames | Static IP Range | Monitoring Method |
 | :--- | :---: | :--- | :--- | :--- |
 | **Production Servers** | **3** | `SRV-APP01`, `SRV-DB01`, `SRV-BACKUP01` | `172.25.10.11` – `.13` | **Zabbix Agent 2** (CPU, Memory, Disk, OS Health) |
